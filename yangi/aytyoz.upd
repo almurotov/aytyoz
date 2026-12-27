@@ -1,0 +1,63 @@
+AYTYOZ1 4c09444f57ad2c700f9a5a83d4afbbf2d6584c708619eb2331fac22da7b325a3c62139f66a9cd25db4e6c03c69129a0a142b5ed7138150d71630dae187eb705a
+{
+  "format": 1,
+  "version": "1.7.1",
+  "date": "2026-12-28",
+  "notes": {
+    "uz": [
+      "AytYoz endi oʻzini yangilaydi va faqat oʻzgargan qismini yuklaydi",
+      "Gapni qayta yozish: oʻzbekcha va inglizcha variantlar taklif qilinadi",
+      "Gap grammatikasida koʻproq xato topiladi",
+      "Fayldan matn: bir nechta fayl navbat bilan oʻqiladi, subtitr saqlanadi"
+    ],
+    "ru": [
+      "AytYoz теперь обновляется сам и скачивает только изменённую часть",
+      "Переписывание предложений: варианты на узбекском и английском",
+      "Проверка грамматики находит больше ошибок",
+      "Текст из файла: несколько файлов по очереди, сохранение субтитров"
+    ],
+    "en": [
+      "AytYoz now updates itself and downloads only the part that changed",
+      "Rewriting of sentences: suggestions in Uzbek and English",
+      "The grammar check finds more mistakes",
+      "Text from a file: several files one after another, subtitles can be saved"
+    ]
+  },
+  "exe": {
+    "size": 19860480,
+    "sha256": "876a56197bdbb3d7e926d0b3ae8da99bc24f5e832dd7b2b65dc7e29cb6a86360",
+    "whole": {
+      "size": 11786353,
+      "sha256": "d8e285c3858a5fe1140aed54a19aadc039cc21c4b588c4a9330daaeae1c7474f"
+    },
+    "patches": []
+  },
+  "files": [
+    {
+      "place": "app",
+      "name": "LICENSE.txt",
+      "data": {
+        "size": 35823,
+        "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+        "whole": {
+          "size": 12311,
+          "sha256": "68e064afebd12ec6efcb673d730fa68a7102a1b963ee92eb32496c9d26b953d3"
+        },
+        "patches": []
+      }
+    },
+    {
+      "place": "app",
+      "name": "THIRD-PARTY.txt",
+      "data": {
+        "size": 66089,
+        "sha256": "52fc97f6cdf42ad5ce81ea596f8ea8485f45d51c56e2a82513908e5c7dfc8789",
+        "whole": {
+          "size": 13142,
+          "sha256": "91e4c33a8ef59543b52b7ac43f12e9110d336244b5f3ba3baa0c3d92d2640d03"
+        },
+        "patches": []
+      }
+    }
+  ]
+}
