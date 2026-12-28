@@ -1,36 +1,38 @@
-AYTYOZ1 4c09444f57ad2c700f9a5a83d4afbbf2d6584c708619eb2331fac22da7b325a3c62139f66a9cd25db4e6c03c69129a0a142b5ed7138150d71630dae187eb705a
+AYTYOZ1 9bbafe72c56e594b5de8f5387bd4b193ddcfde4aa3f7614bcfaf0884a97d805f40e83abf8352d2b075172e8a8966c4072e481ea605a6d3dfcb71f8b948411643
 {
   "format": 1,
-  "version": "1.7.1",
+  "version": "1.7.2",
   "date": "2026-12-28",
   "notes": {
     "uz": [
-      "AytYoz endi oʻzini yangilaydi va faqat oʻzgargan qismini yuklaydi",
-      "Gapni qayta yozish: oʻzbekcha va inglizcha variantlar taklif qilinadi",
-      "Gap grammatikasida koʻproq xato topiladi",
-      "Fayldan matn: bir nechta fayl navbat bilan oʻqiladi, subtitr saqlanadi"
+      "Dastur olib tashlanganda band boʻlib turgan fayllar ham ishonchliroq oʻchadi",
+      "Kichik yangilanish: faqat oʻzgargan qism yuklab olinadi"
     ],
     "ru": [
-      "AytYoz теперь обновляется сам и скачивает только изменённую часть",
-      "Переписывание предложений: варианты на узбекском и английском",
-      "Проверка грамматики находит больше ошибок",
-      "Текст из файла: несколько файлов по очереди, сохранение субтитров"
+      "При удалении программы занятые файлы удаляются надёжнее",
+      "Небольшое обновление: скачивается только изменённая часть"
     ],
     "en": [
-      "AytYoz now updates itself and downloads only the part that changed",
-      "Rewriting of sentences: suggestions in Uzbek and English",
-      "The grammar check finds more mistakes",
-      "Text from a file: several files one after another, subtitles can be saved"
+      "Files that are in use are removed more reliably when you uninstall the app",
+      "A small update: only the part that changed is downloaded"
     ]
   },
   "exe": {
-    "size": 19860480,
-    "sha256": "876a56197bdbb3d7e926d0b3ae8da99bc24f5e832dd7b2b65dc7e29cb6a86360",
+    "size": 19860992,
+    "sha256": "c37ae95597deb085703be85f727ed6e9b2c86a32352d9f1c4b02e15c24035299",
     "whole": {
-      "size": 11786353,
-      "sha256": "d8e285c3858a5fe1140aed54a19aadc039cc21c4b588c4a9330daaeae1c7474f"
+      "size": 11786351,
+      "sha256": "2e495c26418193c0af8f30cbd05723a1c75dea27a3614ff63442dc8431669746"
     },
-    "patches": []
+    "patches": [
+      {
+        "from": "876a56197bdbb3d7e926d0b3ae8da99bc24f5e832dd7b2b65dc7e29cb6a86360",
+        "part": {
+          "size": 244676,
+          "sha256": "965734d0ae29c817cb7d3b3a5da69700a64cd213162a754ead69739ff4731e1f"
+        }
+      }
+    ]
   },
   "files": [
     {
