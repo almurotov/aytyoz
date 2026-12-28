@@ -2,7 +2,7 @@
 
 Windows uchun bepul dastur: gapirasiz, matn yoziladi. Belgilangan matnning xatolarini ham topib tuzatadi.
 
-**[AytYozSetup.exe ni yuklab olish](https://github.com/almurotov/aytyoz/releases/latest/download/AytYozSetup.exe)** (46 MB, Windows 10 va 11, 64 bitli)
+**[AytYozSetup.exe ni yuklab olish](https://github.com/almurotov/aytyoz/releases/latest/download/AytYozSetup.exe)** (57 MB, Windows 10 va 11, 64 bitli)
 
 - Ovozli yozuv: istalgan dasturda `Win+Alt+Space` ni bosib gapirasiz, matn kursor turgan joyga tushadi.
 - Tekshiruv: matnni belgilab `Win+Alt+X` ni bosasiz. Oʻzbekcha va inglizcha ishlaydi.
