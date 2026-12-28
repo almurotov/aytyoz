@@ -1,35 +1,51 @@
-AYTYOZ1 9bbafe72c56e594b5de8f5387bd4b193ddcfde4aa3f7614bcfaf0884a97d805f40e83abf8352d2b075172e8a8966c4072e481ea605a6d3dfcb71f8b948411643
+AYTYOZ1 a09e68ec3192348ecdc09728053259768b69af48a6951261010e1af36e7919b14f4999e3fe20f9293b01fe79f2cc37b0275c191399e05f36d88a1363c449667f
 {
   "format": 1,
-  "version": "1.7.2",
-  "date": "2026-12-28",
+  "version": "1.8.0",
+  "date": "2026-12-29",
   "notes": {
     "uz": [
-      "Dastur olib tashlanganda band boʻlib turgan fayllar ham ishonchliroq oʻchadi",
-      "Kichik yangilanish: faqat oʻzgargan qism yuklab olinadi"
+      "Tekshiruv kelishik va egalik qoʻshimchalarida endi koʻproq xato topadi",
+      "Masalan, «Onam bozordan qaytib, oshxona kirdi» gapida «oshxonaga» taklif qilinadi",
+      "Bu yangi topilmalar faqat taklif: ularni bittalab oʻzingiz tanlaysiz",
+      "Tekshiruv baʼzan adashishi mumkin. Hammasi avvalgidek internetsiz ishlaydi, matnlar kompyuterdan chiqmaydi",
+      "Dastur taxminan 12 MB kattalashdi. Sizda 1.7.1 yoki undan yangiroq versiya boʻlsa, «Yangilanishni tekshirish» tugmasini bosing"
     ],
     "ru": [
-      "При удалении программы занятые файлы удаляются надёжнее",
-      "Небольшое обновление: скачивается только изменённая часть"
+      "Проверка теперь находит больше ошибок в окончаниях падежей и принадлежности",
+      "Например, в «Onam bozordan qaytib, oshxona kirdi» она предложит «oshxonaga»",
+      "Эти новые находки всегда только предложения: каждую вы выбираете сами",
+      "Иногда проверка может ошибаться. Всё по-прежнему работает без интернета, тексты не покидают компьютер",
+      "Программа стала больше примерно на 12 МБ. Если у вас версия 1.7.1 или новее, нажмите «Проверить обновления»"
     ],
     "en": [
-      "Files that are in use are removed more reliably when you uninstall the app",
-      "A small update: only the part that changed is downloaded"
+      "The check now finds more mistakes in case and possessive endings",
+      "For example, in “Onam bozordan qaytib, oshxona kirdi” it offers “oshxonaga”",
+      "These new findings are only suggestions: you choose each one yourself",
+      "The check can still be wrong sometimes. Everything still works offline, and your texts do not leave your computer",
+      "The app is about 12 MB bigger. If you have version 1.7.1 or later, click “Check for updates”"
     ]
   },
   "exe": {
-    "size": 19860992,
-    "sha256": "c37ae95597deb085703be85f727ed6e9b2c86a32352d9f1c4b02e15c24035299",
+    "size": 31640576,
+    "sha256": "c5b753e35efa4dc4fa35964a07a7f101e9484925ba7eec4ea5ea04ef29c7fa9f",
     "whole": {
-      "size": 11786351,
-      "sha256": "2e495c26418193c0af8f30cbd05723a1c75dea27a3614ff63442dc8431669746"
+      "size": 23497865,
+      "sha256": "932dae29a9d8b00e6dc98a6a1be5a222df264afc2d3a0a51172d8b40af72ee2e"
     },
     "patches": [
       {
         "from": "876a56197bdbb3d7e926d0b3ae8da99bc24f5e832dd7b2b65dc7e29cb6a86360",
         "part": {
-          "size": 244676,
-          "sha256": "965734d0ae29c817cb7d3b3a5da69700a64cd213162a754ead69739ff4731e1f"
+          "size": 12181347,
+          "sha256": "2b4e1027a2a2edf8b71c1397ded4c94948466a1c2dd6a829738af5ec55028ec4"
+        }
+      },
+      {
+        "from": "c37ae95597deb085703be85f727ed6e9b2c86a32352d9f1c4b02e15c24035299",
+        "part": {
+          "size": 12169974,
+          "sha256": "fab82b64428f045b55431181173686d195060ea3c4cef63edeb2d21b6f432120"
         }
       }
     ]
@@ -52,11 +68,11 @@ AYTYOZ1 9bbafe72c56e594b5de8f5387bd4b193ddcfde4aa3f7614bcfaf0884a97d805f40e83abf
       "place": "app",
       "name": "THIRD-PARTY.txt",
       "data": {
-        "size": 66089,
-        "sha256": "52fc97f6cdf42ad5ce81ea596f8ea8485f45d51c56e2a82513908e5c7dfc8789",
+        "size": 67709,
+        "sha256": "d7e33301a84ce48ee864391ec7b88c60f273c1479d3eee852984ba1d7ee0b60d",
         "whole": {
-          "size": 13142,
-          "sha256": "91e4c33a8ef59543b52b7ac43f12e9110d336244b5f3ba3baa0c3d92d2640d03"
+          "size": 13530,
+          "sha256": "e6cb9f67376b421f8d6de97470f8a0b6312b3e52120bc25b39d1fabc9a543dc2"
         },
         "patches": []
       }
